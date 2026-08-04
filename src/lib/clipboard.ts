@@ -1,4 +1,7 @@
-import { ACCEPTED_FILE_TYPES, MAX_FILE_SIZE_MB } from "@/sections/UploadCard";
+import {
+  ACCEPTED_FILE_TYPES,
+  MAX_FILE_SIZE_BYTES,
+} from "@/lib/constants";
 
 /**
  * Feature-detects the modern async Clipboard API's image-reading support.
@@ -24,7 +27,7 @@ export type ClipboardImageResult =
 /**
  * Reads the system clipboard and extracts the first supported image, if
  * any. Reuses the exact same accepted formats and size limit as file
- * upload (`ACCEPTED_FILE_TYPES` / `MAX_FILE_SIZE_MB`, imported from
+ * upload (`ACCEPTED_FILE_TYPES` / `MAX_FILE_SIZE_BYTES`, imported from
  * `UploadCard` rather than redefined here) so "same limit as Upload"
  * holds by construction, not by coincidence.
  *
@@ -52,10 +55,13 @@ export async function readClipboardImage(): Promise<ClipboardImageResult> {
     const matchedType = ACCEPTED_FILE_TYPES.find((type) => item.types.includes(type));
     if (!matchedType) continue;
 
-    const blob = await item.getType(matchedType);
-    if (blob.size > MAX_FILE_SIZE_MB * 1024 * 1024) {
-      return { kind: "too-large" };
-    }
+
+
+const blob = await item.getType(matchedType);
+
+if (blob.size > MAX_FILE_SIZE_BYTES) {
+  return { kind: "too-large" };
+}
 
     const extension = matchedType.split("/")[1];
     const file = new File([blob], `clipboard-image.${extension}`, { type: matchedType });

@@ -42,7 +42,7 @@ const FAQS = [
   {
     question: "What is the maximum file size?",
     answer:
-      "The current upload limit is 10 MB per image.",
+      "The current upload limit is 20 MB per image.",
   },
   {
     question: "Who develops OCRMint?",

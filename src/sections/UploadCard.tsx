@@ -2,15 +2,14 @@ import { useId, useState } from "react";
 import type { DragEvent, SVGProps } from "react";
 import { cn } from "@/lib/cn";
 import { useFileInput } from "@/hooks/useFileInput";
+import { ACCEPTED_FILE_TYPES, MAX_FILE_SIZE_MB,
+} from "@/lib/constants";
 
 /**
  * Single source of truth for accepted formats and size limit — used for
  * both file inputs' `accept` attribute (this one and the Upload Image CTA
  * in `Hero`) and the label copy below.
  */
-export const ACCEPTED_FILE_TYPES = ["image/png", "image/jpeg", "image/webp"] as const;
-export const ACCEPTED_FILE_LABEL = "Supports PNG • JPG • JPEG • WEBP";
-export const MAX_FILE_SIZE_MB = 10;
 
 export interface UploadCardProps {
   /**
