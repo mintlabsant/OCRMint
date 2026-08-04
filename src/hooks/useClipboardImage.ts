@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo } from "react";
 import { isClipboardApiSupported, readClipboardImage } from "@/lib/clipboard";
-import { MAX_FILE_SIZE_MB } from "@/sections/UploadCard";
+import { MAX_FILE_SIZE_MB } from "@/lib/constants";
 
 export interface UseClipboardImageOptions {
   /** Called with a File when a supported image is found on the clipboard. */
@@ -28,7 +28,7 @@ const ERROR_MESSAGES: Record<Exclude<Awaited<ReturnType<typeof readClipboardImag
 /**
  * Wires up clipboard-image pasting: a manual trigger (the Paste Image
  * button) and a global Ctrl+V / Cmd+V listener (ignored while an input,
- * textarea, or contenteditable element is focused, so it never
+ * textarea, or content editable element is focused, so it never
  * interferes with editing the extracted text). Both paths call the same
  * `readClipboardImage()` and the same `onImage`/`onError` callbacks —
  * there's exactly one clipboard-reading implementation here, not two.

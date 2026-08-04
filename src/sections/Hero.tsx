@@ -2,8 +2,8 @@ import type { SVGProps } from "react";
 import { Button, Container, Section } from "@/components/ui";
 import { DecorativeBackground } from "@/components/background/DecorativeBackground";
 import { useFileInput } from "@/hooks/useFileInput";
-import { ACCEPTED_FILE_TYPES, UploadCard } from "./UploadCard";
-
+import { UploadCard } from "./UploadCard";
+import { ACCEPTED_FILE_TYPES } from "@/lib/constants";
 export interface HeroProps {
   onFileSelect?: (file: File) => void;
   onPasteClick?: () => void;
