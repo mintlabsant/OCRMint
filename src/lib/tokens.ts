@@ -13,7 +13,7 @@
  */
 
 export const colors = {
-  primary: "#10B981",
+  primary: "#15be86",
   primaryHover: "#059669",
   background: "#FFFFFF",
   surface: "#F8FAFC",
@@ -24,7 +24,7 @@ export const colors = {
 
 /** Dark-mode counterpart to `colors`, matching the `.dark` values in globals.css. */
 export const darkColors = {
-  primary: "#34D399",
+  primary: "#1bc889",
   primaryHover: "#10B981",
   background: "#0B1210",
   surface: "#131C1A",
