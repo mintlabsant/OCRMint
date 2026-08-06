@@ -5,6 +5,9 @@ import App from "./App";
 import { ThemeProvider } from "@/hooks/useTheme";
 import "@/styles/globals.css";
 import { HelmetProvider } from "react-helmet-async";
+import { initializeAnalytics } from "@/lib/analytics";
+
+initializeAnalytics();
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
