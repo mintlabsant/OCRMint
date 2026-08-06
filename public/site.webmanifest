@@ -2,9 +2,22 @@
   "name": "OCRMint",
   "short_name": "OCRMint",
   "description": "Extract text from images instantly.",
-  "theme_color": "#10b981",
-  "background_color": "#ffffff",
-  "display": "standalone",
   "start_url": "/",
-  "icons": []
+  "display": "standalone",
+  "theme_color": "#22C58B",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }
