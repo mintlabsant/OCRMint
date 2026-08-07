@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router-dom";
 import { Button, Container, Section } from "@/components/ui";
-import { SEO } from "@/components/seo/SEO";
+import { SEO } from "@/components/SEO";
 
 export function NotFound() {
   const navigate = useNavigate();

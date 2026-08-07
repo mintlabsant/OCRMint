@@ -2,7 +2,7 @@ import { Hero } from "@/sections/Hero";
 import { OcrWorkspace } from "@/sections/OcrWorkspace";
 import { useOcr } from "@/hooks/useOcr";
 import { useClipboardImage } from "@/hooks/useClipboardImage";
-import { SEO } from "@/components/seo/SEO";
+import { SEO } from "@/components/SEO";
 
 /**
  * Home page.
