@@ -6,8 +6,10 @@ import { ThemeProvider } from "@/hooks/useTheme";
 import "@/styles/globals.css";
 import { HelmetProvider } from "react-helmet-async";
 import { initializeAnalytics } from "@/lib/analytics";
+import { initializeClarity } from "@/lib/clarity";
 
 initializeAnalytics();
+initializeClarity();
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
