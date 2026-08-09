@@ -17,15 +17,13 @@ export function SEO({
   description,
   keywords = [],
   canonical = "/",
-  image = "/social-preview.png",
+  image,
   robots = "index,follow",
 }: SEOProps) {
   const url = `${SITE_URL}${canonical}`;
 
   return (
     <Helmet>
-      {/* Primary */}
-
       <title>{title}</title>
 
       <meta
@@ -49,8 +47,6 @@ export function SEO({
         rel="canonical"
         href={url}
       />
-
-      {/* Open Graph */}
 
       <meta
         property="og:type"
@@ -77,16 +73,16 @@ export function SEO({
         content={url}
       />
 
-      <meta
-        property="og:image"
-        content={`${SITE_URL}${image}`}
-      />
-
-      {/* Twitter */}
+      {image && (
+        <meta
+          property="og:image"
+          content={`${SITE_URL}${image}`}
+        />
+      )}
 
       <meta
         name="twitter:card"
-        content="summary_large_image"
+        content="summary"
       />
 
       <meta
@@ -99,10 +95,12 @@ export function SEO({
         content={description}
       />
 
-      <meta
-        name="twitter:image"
-        content={`${SITE_URL}${image}`}
-      />
+      {image && (
+        <meta
+          name="twitter:image"
+          content={`${SITE_URL}${image}`}
+        />
+      )}
     </Helmet>
   );
 }
