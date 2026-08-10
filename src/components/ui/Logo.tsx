@@ -48,58 +48,58 @@ export function Logo({
         <path d="M12 21c-4-1-7-5-7-10 4 0 7 3 7 7 0-4 3-7 7-7 0 5-3 9-7 10Z" />
       </svg>
 
-      <style>{`
-        .mint-leaf-flight {
-          animation: mint-leaf-flight 10s linear infinite;
-          will-change: transform;
-        }
+    <style>{`
+  .mint-leaf-flight {
+    animation: mint-leaf-flight 10s linear 1 forwards;
+    will-change: transform;
+  }
 
-        @keyframes mint-leaf-flight {
-          0% {
-            transform: translate3d(-30px, 0, 0) rotate(12deg);
-          }
+  @keyframes mint-leaf-flight {
+    0% {
+      transform: translate3d(-30px, 0, 0) rotate(12deg);
+    }
 
-          10% {
-            transform: translate3d(10vw, -18px, 0) rotate(42deg);
-          }
+    10% {
+      transform: translate3d(10vw, -18px, 0) rotate(42deg);
+    }
 
-          22% {
-            transform: translate3d(22vw, 10px, 0) rotate(75deg);
-          }
+    22% {
+      transform: translate3d(22vw, 10px, 0) rotate(75deg);
+    }
 
-          35% {
-            transform: translate3d(35vw, -25px, 0) rotate(115deg);
-          }
+    35% {
+      transform: translate3d(35vw, -25px, 0) rotate(115deg);
+    }
 
-          48% {
-            transform: translate3d(48vw, 8px, 0) rotate(155deg);
-          }
+    48% {
+      transform: translate3d(48vw, 8px, 0) rotate(155deg);
+    }
 
-          61% {
-            transform: translate3d(61vw, -20px, 0) rotate(200deg);
-          }
+    61% {
+      transform: translate3d(61vw, -20px, 0) rotate(200deg);
+    }
 
-          74% {
-            transform: translate3d(74vw, 14px, 0) rotate(245deg);
-          }
+    74% {
+      transform: translate3d(74vw, 14px, 0) rotate(245deg);
+    }
 
-          87% {
-            transform: translate3d(87vw, -12px, 0) rotate(300deg);
-          }
+    87% {
+      transform: translate3d(87vw, -12px, 0) rotate(300deg);
+    }
 
-          100% {
-            transform: translate3d(calc(100vw + 30px), 5px, 0)
-              rotate(360deg);
-          }
-        }
+    100% {
+      transform: translate3d(calc(100vw + 30px), 5px, 0)
+        rotate(360deg);
+    }
+  }
 
-        @media (prefers-reduced-motion: reduce) {
-          .mint-leaf-flight {
-            animation: none;
-            transform: translate3d(-30px, 0, 0) rotate(12deg);
-          }
-        }
-      `}</style>
+  @media (prefers-reduced-motion: reduce) {
+    .mint-leaf-flight {
+      animation: none;
+      transform: translate3d(-30px, 0, 0) rotate(12deg);
+    }
+  }
+`}</style>
     </>
   );
 }
