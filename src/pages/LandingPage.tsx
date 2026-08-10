@@ -1,17 +1,18 @@
-import { Navigate, useParams } from "react-router-dom";
+import { useParams } from "react-router-dom";
 
 import { tools } from "@/data/tools";
 import LandingRenderer from "@/components/landing/LandingRenderer";
+import { NotFound } from "@/pages/NotFound";
 
 export default function LandingPage() {
-  const { toolSlug } = useParams();
+  const { toolSlug } = useParams<{ toolSlug: string }>();
 
   const tool = tools.find(
-    (tool) => tool.slug === `/${toolSlug}`
+    (item) => item.slug === `/${toolSlug}`
   );
 
   if (!tool) {
-    return <Navigate to="/404" replace />;
+    return <NotFound />;
   }
 
   return <LandingRenderer tool={tool} />;
