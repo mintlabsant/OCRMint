@@ -140,7 +140,7 @@ export const tools: ToolPage[] = [
       "/jpg-to-text",
       "/png-to-text",
       "/jpeg-to-text",
-      "/photo-to-text",
+      "/screenshot-to-text",
     ],
 
     cta: {
@@ -253,7 +253,7 @@ export const tools: ToolPage[] = [
       "/image-to-text",
       "/png-to-text",
       "/jpeg-to-text",
-      "/photo-to-text",
+      "/screenshot-to-text",
     ],
 
     cta: {
@@ -371,7 +371,7 @@ export const tools: ToolPage[] = [
       "/image-to-text",
       "/jpg-to-text",
       "/jpeg-to-text",
-      "/photo-to-text",
+      "/screenshot-to-text",
     ],
 
     cta: {
@@ -489,7 +489,7 @@ export const tools: ToolPage[] = [
       "/image-to-text",
       "/jpg-to-text",
       "/png-to-text",
-      "/photo-to-text",
+      "/screenshot-to-text",
     ],
 
     cta: {
@@ -514,6 +514,130 @@ export const tools: ToolPage[] = [
         question: "Do I need to sign up to convert a JPEG?",
         answer:
           "No. OCRMint is designed to let you use the converter without creating an account.",
+      },
+    ],
+  },
+
+  {
+    id: "screenshot-to-text",
+    slug: "/screenshot-to-text",
+
+    seo: {
+      title: "Screenshot to Text Converter | Free OCR | OCRMint",
+      description:
+        "Extract text from screenshots online with OCRMint. Convert screenshots into editable text quickly, privately and for free.",
+      keywords: [
+        "screenshot to text",
+        "screenshot text extractor",
+        "extract text from screenshot",
+        "screenshot ocr",
+        "image screenshot to text",
+        "convert screenshot to text",
+      ],
+      canonical: "/screenshot-to-text",
+      robots: "index,follow",
+    },
+
+    hero: {
+      title: "Convert Screenshots to Text",
+      description:
+        "Extract readable text from screenshots and turn it into editable text directly in your browser. Free, fast and easy to use.",
+    },
+
+    features: {
+      heading: "Extract Text From Screenshots Easily",
+      description:
+        "OCRMint lets you turn text captured in screenshots into editable text without manually typing everything again.",
+
+      items: [
+        {
+          title: "Free Screenshot OCR",
+          description:
+            "Extract text from screenshots without subscriptions or unnecessary sign-up steps.",
+        },
+        {
+          title: "Works in Your Browser",
+          description:
+            "Process your screenshot directly through the OCRMint web interface.",
+        },
+        {
+          title: "Useful for Digital Content",
+          description:
+            "Extract text from webpages, applications, messages, documents and other screen captures.",
+        },
+        {
+          title: "Copy the Result",
+          description:
+            "Take the extracted text and reuse it in notes, documents, emails or other applications.",
+        },
+      ],
+    },
+
+    useCases: [
+      "Webpage Screenshots",
+      "App Screenshots",
+      "Chat Screenshots",
+      "Online Documents",
+      "Study Materials",
+      "Software Interfaces",
+    ],
+
+    howItWorks: {
+      heading: "How Screenshot to Text Works",
+
+      steps: [
+        {
+          title: "Upload Your Screenshot",
+          description:
+            "Select a screenshot containing the text you want to extract.",
+        },
+        {
+          title: "OCRMint Reads the Text",
+          description:
+            "OCRMint analyses the screenshot and identifies readable text within it.",
+        },
+        {
+          title: "Copy the Extracted Text",
+          description:
+            "Review the OCR result and copy the text into the document or application you need.",
+        },
+      ],
+    },
+
+    relatedTools: [
+      "/image-to-text",
+      "/jpg-to-text",
+      "/png-to-text",
+      "/jpeg-to-text",
+    ],
+
+    cta: {
+      heading: "Have a Screenshot With Text?",
+      description:
+        "Upload it to OCRMint and turn the visible text into editable content.",
+      buttonText: "Extract Screenshot Text",
+    },
+
+    faq: [
+      {
+        question: "Can I convert a screenshot to text for free?",
+        answer:
+          "Yes. OCRMint provides a free screenshot-to-text OCR tool.",
+      },
+      {
+        question: "What kind of screenshots can I use?",
+        answer:
+          "You can use screenshots containing readable printed or digital text, including screenshots of webpages, applications, messages and documents.",
+      },
+      {
+        question: "Will OCR work on every screenshot?",
+        answer:
+          "OCR accuracy depends on image quality, text size, contrast, layout and other factors. Clear screenshots with readable text generally produce better results.",
+      },
+      {
+        question: "Do I need to type the text manually?",
+        answer:
+          "No. OCRMint automatically attempts to detect and extract readable text from the screenshot.",
       },
     ],
   },
